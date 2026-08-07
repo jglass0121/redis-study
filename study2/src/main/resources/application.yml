@@ -1,0 +1,5 @@
+spring:
+  data:
+    redis:
+      host: localhost  # 로컬(내 컴퓨터)에서 띄운 Redis
+      port: 6379       # Redis 기본 포트번호
